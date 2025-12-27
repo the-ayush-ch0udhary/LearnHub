@@ -1,6 +1,6 @@
-# SparkByte Frontend
+# LearnHub Frontend
 
-This folder contains the frontend part of the SparkByte project.  
+This folder contains the frontend part of the LearnHub project.  
 The frontend is responsible for the user interface and interacts with the backend API to handle authentication, lectures, and documents.
 
 The application is built using React and styled with Tailwind CSS. It is designed to run locally during development and can be connected to the backend server through environment configuration.
@@ -17,7 +17,7 @@ Yarn as the package manager
 The public folder contains the main HTML file used by React.  
 The src folder contains all application logic and UI code.
 
-Inside src:
+Inside src:  
 Components contains reusable UI components.  
 Pages contains different pages of the application.  
 Hooks contains custom React hooks.  
@@ -57,7 +57,7 @@ Any changes made to the code will automatically reload the page during developme
 
 ## Notes
 
-This frontend is intended to work together with the SparkByte backend.  
+This frontend is intended to work together with the LearnHub backend.  
 The backend must be running for full functionality.  
 No sensitive information is stored in the repository.
 

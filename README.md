@@ -1,6 +1,6 @@
-# SparkByte
+# LearnHub
 
-SparkByte is a full stack web application built as a learning and development project.  
+LearnHub is a full stack web application built as a learning and development project.  
 The project focuses on user authentication, lecture management, and document handling using a modern web stack.
 
 The application is divided into two main parts: a backend built with FastAPI and a frontend built with React. Both parts are designed to run locally during development.
